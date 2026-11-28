@@ -24,9 +24,9 @@ block content
         if page.description
           p.channel-hero__desc= page.description
 
-  section.site-container(style="padding:36px 24px 72px")
+  section.site-container.project-body
     div.project-layout
-      article.prose
+      article.prose.project-main
         != page.content
 
         if prevProj || nextProj
@@ -36,7 +36,7 @@ block content
                 span.post-nav__label ← 上一个项目
                 span.post-nav__title= prevProj.title_zh
             else
-              div
+              div.post-nav__spacer
             if nextProj
               a.post-nav__item.post-nav__item--next(href=url_for(nextProj.url))
                 span.post-nav__label 下一个项目 →
@@ -54,9 +54,9 @@ block content
                 span.meta-row__label 当前状态
                 span.meta-row__val= proj.status
             if proj.tags && proj.tags.length
-              div(style="margin-top:14px;display:flex;flex-wrap:wrap;gap:6px")
+              div.aside-card__tags
                 each t in proj.tags
-                  span.filter-chip(style="cursor:default;font-size:0.75rem;padding:3px 10px")= t
-          div(style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border)")
-            p(style="font-size:0.82rem;color:var(--text-secondary);margin:0 0 12px") 对工业软件集成或 AI 落地架构感兴趣？
-            a.btn.btn--primary(href="mailto:adymilk@icloud.com?subject=个人品牌网站合作与交流" style="width:100%;justify-content:center") 预约交流与合作
+                  span.filter-chip.aside-card__tag= t
+          div.aside-card__cta-box
+            p.aside-card__cta-desc 对工业软件集成或 AI 落地架构感兴趣？
+            a.btn.btn--primary.aside-card__cta-btn(href="mailto:adymilk@icloud.com?subject=个人品牌网站合作与交流") 预约交流与合作
