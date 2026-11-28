@@ -1,7 +1,6 @@
 # =============================================================================
 # About 页面独立数据源 (source/_data/about.yml)
-# 修改本文件即可更新 /about/ 页面全部文案、照片与项目展示，无需改动模板代码。
-# 未提供的具体企业名称、活动名称、数据指标均保留为通用描述或 [可编辑占位]。
+# 修改本文件即可更新 /about/ 页面全部文案、照片与项目展示。
 # =============================================================================
 
 hero:
@@ -24,8 +23,8 @@ intro:
   title_en: Beyond Technology, Creating Value.
   title_zh: 不止于技术，更关注价值创造。
   paragraphs:
-    - 我的职业经历横跨技术研发、工业软件产品规划、解决方案设计和商业化落地。
-    - 相比单纯关注技术本身，我更关注技术如何解决实际问题、产品如何创造用户价值，以及创新如何形成可持续的商业模式。
+    - 我的职业经历横跨技术研发、工业软件产品规划、解决方案设计和商业化落地，目前在 TECHMAX 担任高级系统架构师与解决方案工程师，带领 5 人研发团队持续推进工业质量分析软件与企业数据平台建设。
+    - 相比单纯关注技术本身，我更关注技术如何解决真实业务问题、产品如何沉淀为可复制的标准化能力，以及创新如何形成可持续的商业价值。
 
 capabilities:
   title: What I Do
@@ -37,15 +36,15 @@ capabilities:
     - num: "02"
       tag: TECHNOLOGY
       title: 技术与架构
-      desc: AI Agent、数据工程、ETL、企业级软件架构、系统集成。
+      desc: AI Agent、数据工程、ETL、企业级 B/S 软件架构、多源系统集成。
     - num: "03"
       tag: PRODUCT
       title: 产品与创新
-      desc: 产品战略、需求分析、产品规划、交互设计、从 0 到 1。
+      desc: 产品战略、需求分析、产品规划、版本迭代、从 0 到 1 商业化沉淀。
     - num: "04"
       tag: BUSINESS
       title: 商业与落地
-      desc: 解决方案规划、项目交付、商业化探索、客户沟通与资源协同。
+      desc: 解决方案规划、售前宣讲、项目交付、客户续约支持与跨部门资源协同。
 
 speaking:
   title_en: Ideas Worth Sharing.
@@ -56,7 +55,6 @@ speaking:
     - Industry Sharing
     - Technology Presentation
     - Professional Training
-  # 全部使用已导入的真实高清摄影照片，不重复展示同一张照片。
   main_photo:
     src: /img/about/speaking-01.jpg
     alt: 工业软件与数据分析主题演讲舞台全景
@@ -75,40 +73,40 @@ speaking:
 projects:
   title: From Ideas to Impact.
   items:
-    - name: 工业 SPC / MSA 软件产品与实时监控
+    - name: BSA-SPC 工业统计过程控制与实时监控平台
       type: 工业 SPC / MSA 产品
-      background: 面向制造企业质量工程与过程控制需求，推动统计分析从离线桌面走向产线实时协同。
-      problem: 传统离线分析反馈滞后，一线质量人员难以实时捕捉制程趋势波动。
-      role: 产品规划、二次开发架构设计与端到端交付落地。
-      outcome: "[可编辑占位：例如 形成可演示的实时监控链路，缩短异常响应周期]"
+      background: 面向制造企业质量工程与过程控制需求，推动统计分析从离线桌面走向产线在线实时监控。
+      problem: 传统离线分析反馈滞后，一线质量人员难以实时捕捉制程趋势波动与过程能力变化。
+      role: 产品规划、系统架构设计、5 人研发团队协作推进及客户交付支持。
+      outcome: 推动制造业质量管理从人工统计向在线化、实时化转型，系列产品累计服务约 40 家制造企业、参与约 50 个项目落地。
       link: /projects/realtime-spc-control-chart/
-    - name: 工业数据分析平台与引擎桥接
+    - name: BSA-MSA 与工业统计分析引擎桥接平台
       type: 工业数据分析平台
-      background: 企业级质量管理平台需要统一调用专业统计分析内核，生成标准化控制图与分析报告。
-      problem: 桌面级统计软件 COM 接口无法被 Web 服务端直接并发调用，存在阻塞与稳定性隐患。
-      role: 核心桥接服务架构设计、异步任务状态机实现与工程交付。
-      outcome: "[可编辑占位：例如 打通 Web 平台与专业统计引擎的自动化交付链路]"
+      background: 企业级质量管理平台需要统一调用专业统计分析内核，生成标准化 MSA / SPC 控制图与合规分析报告。
+      problem: 桌面级统计软件 COM 接口无法被 Web 服务端直接并发调用，且人工制表效率低、口径易漂移。
+      role: 核心桥接服务架构设计、Minitab 算法与 Python 工程化融合、售前演示与客户交付。
+      outcome: 打通 Web 平台与专业统计引擎的自动化交付链路，帮助制造企业建立标准化测量系统分析与统计报告流程。
       link: /projects/minitab-com-bridge/
-    - name: 企业多源数据集成与 ETL 架构
+    - name: BSA Data Hub 企业多源数据集成与 ETL 架构
       type: 数据集成与 ETL 架构
-      background: 制造现场并存 MES、LIMS、设备日志与离线台账，制约上层数据分析与 AI 应用。
-      problem: 数据孤岛严重、口径不统一且存在脏数据，导致分析结果失真。
-      role: 数据架构设计、清洗校验规则制定与自动化同步方案规划。
-      outcome: "[可编辑占位：例如 沉淀标准化 Analysis-Ready 数据底座方案]"
+      background: 制造现场并存 MES、ERP、SQL Server、MySQL、设备日志与离线台账，制约上层数据分析与 AI 应用。
+      problem: 数据孤岛严重、口径不统一且存在脏数据，导致分析结果失真与项目重复定制成本高。
+      role: 企业数据平台整体架构规划、多源连接器体系、ETL 清洗流程及统一测量事件模型设计。
+      outcome: 沉淀面向工业质量分析的数据底座规划与集成方案，为 SPC、MSA 及后续多分析引擎协同奠定数据基础（持续演进中）。
       link: /projects/enterprise-etl-integration/
-    - name: 企业 AI Agent 应用与知识工作流
+    - name: 企业 AI Agent 应用与知识工作流探索
       type: 企业 AI Agent 应用
-      background: 探索大模型、RAG 企业知识库与 MCP 工具链在工业质量分析与业务决策中的企业级应用。
-      problem: 通用大模型在专业工业场景存在幻觉风险，且缺乏客观的上线评测标准。
-      role: AI Agent 工作流设计、确定性工具封装与 Golden Set 评测体系构建。
-      outcome: "[可编辑占位：例如 构建可回归评测的企业级 AI 原型架构]"
+      background: 探索大模型、RAG 企业知识库、AI Workflow 与 MCP 工具链在工业质量分析与业务决策中的企业级应用。
+      problem: 通用大模型在专业工业场景存在数值幻觉风险，且缺乏可控的工具调用边界与回归评测机制。
+      role: AI Agent 工作流设计、确定性工具封装与自动化评测闭环架构探索。
+      outcome: 形成“确定性统计引擎 + RAG 行业知识 + 评测闭环”的企业级工业 AI 落地架构范式，并持续结合业务场景演进验证。
       link: /projects/industrial-ai-agent-platform/
-    - name: AI 与传统产业结合的创新产品探索
-      type: 创新产品实践
-      background: 围绕传统制造业与企业服务场景，持续验证高 ROI 的智能化切入点与商业化模式。
-      problem: 许多技术方案脱离产线实际预算与操作习惯，难以实现商业闭环。
-      role: 客户需求调研、产品定义、方案宣讲与商业化路径验证。
-      outcome: "[可编辑占位：持续探索与行业共创中]"
+    - name: 工业软件商业化与产品标准化实践
+      type: 产品商业化实践
+      background: 围绕传统制造业质量数字化场景，平衡客户定制诉求与标准产品演进，探索可持续的 B2B 商业化路径。
+      problem: 许多工业软件项目容易陷入一次性定制泥潭，难以形成可复制的产品能力与长期客户续约。
+      role: 售前方案交流、产品演示、项目交付协同与共性需求产品化沉淀。
+      outcome: 将服务约 40 家客户、约 50 个项目中的共性场景沉淀为标准化产品模块，支撑客户持续升级与长期合作。
       link: /projects/
 
 philosophy:
@@ -145,4 +143,4 @@ contact:
     - 商业合作与资源交流
   email: adymilk@icloud.com
   github: https://github.com/adymilk
-  linkedin: ""   # [可编辑占位：填写您的 LinkedIn 主页 URL]
+  linkedin: ""

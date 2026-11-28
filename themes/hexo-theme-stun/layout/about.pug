@@ -88,11 +88,7 @@ block content
                 figure.ab-gallery__item
                   != responsive_img(g.src, { class: 'speaking-card__img', alt: g.alt, loading: 'lazy', sizes: '(max-width: 768px) 92vw, 420px' })
                   figcaption.ab-gallery__cap= g.caption
-              else
-                div.ab-gallery__placeholder
-                  span.eyebrow PHOTO SLOT
-                  p.ab-gallery__ph-title= g.caption
-                  code.ab-gallery__ph-path= g.placeholder_path
+
 
         div.ab-hero__tags(style="margin-top:24px")
           each st in (spk.tags || [])
