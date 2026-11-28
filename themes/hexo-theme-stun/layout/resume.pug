@@ -41,6 +41,11 @@ block content
           div.r-hero__bio
             each para, idx in (hero.intro || [])
               p(data-zh=para data-en=(hero.intro_en && hero.intro_en[idx]) || para)= para
+          if hero.target_roles && hero.target_roles.length
+            div.r-hero__targets
+              span.r-hero__targets-label(data-zh="适配岗位方向：" data-en="Target Roles: ") 适配岗位方向：
+              each tr, idx in hero.target_roles
+                span.r-target-pill(data-zh=tr data-en=(hero.target_roles_en && hero.target_roles_en[idx]) || tr)= tr
           div.r-hero__meta
             span #{p.name} · #{p.name_en}
             span(data-zh=p.location data-en=p.location_en)= p.location

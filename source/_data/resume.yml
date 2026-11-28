@@ -55,8 +55,18 @@ hero:
   eyebrow: EXECUTIVE RESUME / 个人履历
   headline: 连接技术、产品与商业价值
   headline_en: Bridging Technology, Product & Business Value
-  subtitle: 工业软件产品与技术负责人 · 高级系统架构师 · 企业数字化解决方案专家
-  subtitle_en: Industrial Software Product & Tech Lead · Senior Systems Architect · Enterprise Solutions Specialist
+  subtitle: 主定位：工业软件产品与技术负责人 · 高级系统架构师 / 解决方案负责人
+  subtitle_en: Primary Focus: Industrial Software Product & Tech Lead · Senior Systems / Solutions Architect
+  target_roles:
+    - 工业软件研发 / 技术负责人
+    - 高级解决方案架构师（SA）
+    - B2B 工业产品负责人
+    - 企业数字化 / AI 应用架构师
+  target_roles_en:
+    - Industrial Software R&D / Tech Lead
+    - Principal / Senior Solutions Architect
+    - B2B Industrial Product Lead
+    - Enterprise Digitalization & AI Architect
   intro:
     - 专注工业软件、智能制造与企业数字化领域，具备从软件开发、系统架构、5人研发团队管理到产品规划、解决方案设计和客户交付的复合型经验。
     - 长期参与工业质量分析软件及企业数据平台建设，参与服务约40家客户、约50个项目，持续推动技术能力向产品价值和商业成果转化。
@@ -240,7 +250,7 @@ featured_projects:
       - Contributed to overall product planning, feature architecture, requirements analysis, and release roadmaps.
       - Participated in SPC statistical algorithm productization, systems architecture, and R&D delivery coordination.
       - Delivered client product demonstrations, technical proposals, implementation support, training, and upgrades.
-    value: 推动制造业质量管理从传统人工统计向在线化、数字化和实时化转型。
+    value: 推动制造业质量管理从“人工导出数据、离线 Excel 拼表与事后抽检”转向“产线在线采集、实时判异预警与数字化过程监控”，支撑系列产品在约 40 家制造客户、约 50 个项目中落地应用。
     value_en: Helped manufacturing clients transition quality management from manual statistical spreadsheets to online, digital, real-time monitoring.
     link: /projects/realtime-spc-control-chart/
 
@@ -264,7 +274,7 @@ featured_projects:
       - Planned MSA feature architecture, business workflows, requirements, and iterative product releases.
       - Productized measurement system analysis algorithms and standardized reporting modules with the R&D team.
       - Provided client presentations, solution design, implementation, training, and ongoing technical support.
-    value: 帮助制造企业建立标准化测量系统分析流程，提高质量分析工作的规范性和效率。
+    value: 帮助制造企业从“单机桌面人工逐项操作、截屏汇总报告”转向“B/S 平台标准化 MSA 流程与自动化报告管理”，显著提升质量分析口径一致性与跨部门协同效率。
     value_en: Enabled manufacturing enterprises to establish standardized MSA workflows with higher consistency and analytical efficiency.
     link: /projects/minitab-com-bridge/
 
