@@ -25,10 +25,10 @@ const OBJC_SRC = String.raw`
 
 static const CGFloat PAGE_W = 595.28;
 static const CGFloat PAGE_H = 841.89;
-static const CGFloat MARGIN_L = 40.0;
-static const CGFloat MARGIN_R = 40.0;
-static const CGFloat MARGIN_T = 38.0;
-static const CGFloat MARGIN_B = 40.0;
+static const CGFloat MARGIN_L = 34.0;
+static const CGFloat MARGIN_R = 34.0;
+static const CGFloat MARGIN_T = 32.0;
+static const CGFloat MARGIN_B = 30.0;
 
 @interface PDFWriter : NSObject
 @property (nonatomic) CGContextRef ctx;
@@ -150,11 +150,11 @@ static const CGFloat MARGIN_B = 40.0;
 }
 
 - (void)drawSectionHeader:(NSString *)title sub:(NSString *)sub {
-    [self ensureSpace:28.0];
-    self.y -= 6.0;
+    [self ensureSpace:23.0];
+    self.y -= 4.0;
     CGFloat contentW = PAGE_W - MARGIN_L - MARGIN_R;
-    CTFontRef fTitle = [self font:@"PingFangSC-Semibold" size:10.5];
-    CTFontRef fSub = [self font:@"HelveticaNeue-Medium" size:7.5];
+    CTFontRef fTitle = [self font:@"PingFangSC-Semibold" size:9.8];
+    CTFontRef fSub = [self font:@"HelveticaNeue-Medium" size:7.0];
     CGColorRef dark = [self rgb:17 g:24 b:39];
     CGColorRef accent = [self rgb:43 g:91 b:132];
     NSDictionary *aTitle = @{ (id)kCTFontAttributeName: (__bridge id)fTitle, (id)kCTForegroundColorAttributeName: (__bridge id)dark };
@@ -233,13 +233,13 @@ int main(int argc, const char *argv[]) {
         // Header
         [w drawWrapped:doc[@"eyebrow"] x:MARGIN_L width:headerW fontName:@"HelveticaNeue-Bold" size:7.5 r:43 g:91 b:132 lineSpacing:1.5];
         w.y -= 1.0;
-        [w drawWrapped:doc[@"nameLine"] x:MARGIN_L width:headerW fontName:@"PingFangSC-Semibold" size:17.0 r:17 g:24 b:39 lineSpacing:1.5];
-        [w drawWrapped:doc[@"subtitle"] x:MARGIN_L width:headerW fontName:@"PingFangSC-Medium" size:9.5 r:43 g:91 b:132 lineSpacing:2.0];
-        w.y -= 2.0;
-        [w drawWrapped:doc[@"metaLine1"] x:MARGIN_L width:headerW fontName:@"PingFangSC-Regular" size:8.0 r:55 g:65 b:81 lineSpacing:2.0];
-        [w drawWrapped:doc[@"metaLine2"] x:MARGIN_L width:headerW fontName:@"PingFangSC-Regular" size:8.0 r:55 g:65 b:81 lineSpacing:2.0];
+        [w drawWrapped:doc[@"nameLine"] x:MARGIN_L width:headerW fontName:@"PingFangSC-Semibold" size:15.0 r:17 g:24 b:39 lineSpacing:1.2];
+        [w drawWrapped:doc[@"subtitle"] x:MARGIN_L width:headerW fontName:@"PingFangSC-Medium" size:8.6 r:43 g:91 b:132 lineSpacing:1.6];
+        w.y -= 1.0;
+        [w drawWrapped:doc[@"metaLine1"] x:MARGIN_L width:headerW fontName:@"PingFangSC-Regular" size:7.4 r:55 g:65 b:81 lineSpacing:1.6];
+        [w drawWrapped:doc[@"metaLine2"] x:MARGIN_L width:headerW fontName:@"PingFangSC-Regular" size:7.4 r:55 g:65 b:81 lineSpacing:1.6];
 
-        if (w.y > PAGE_H - MARGIN_T - 84.0) w.y = PAGE_H - MARGIN_T - 84.0;
+        if (w.y > PAGE_H - MARGIN_T - 76.0) w.y = PAGE_H - MARGIN_T - 76.0;
         CGContextSetStrokeColorWithColor(ctx, [w rgb:17 g:24 b:39]);
         CGContextSetLineWidth(ctx, 1.3);
         CGContextMoveToPoint(ctx, MARGIN_L, w.y);
@@ -258,22 +258,22 @@ int main(int argc, const char *argv[]) {
             for (NSDictionary *blk in sec[@"blocks"]) {
                 NSString *type = blk[@"type"];
                 if ([type isEqualToString:@"para"]) {
-                    [w drawWrapped:blk[@"text"] x:MARGIN_L width:contentW fontName:@"PingFangSC-Regular" size:8.4 r:55 g:65 b:81 lineSpacing:2.8];
-                    w.y -= 3.0;
+                    [w drawWrapped:blk[@"text"] x:MARGIN_L width:contentW fontName:@"PingFangSC-Regular" size:7.7 r:55 g:65 b:81 lineSpacing:1.9];
+                    w.y -= 1.4;
                 } else if ([type isEqualToString:@"tags"]) {
-                    [w drawWrapped:blk[@"text"] x:MARGIN_L width:contentW fontName:@"PingFangSC-Medium" size:8.0 r:30 g:67 b:99 lineSpacing:2.5];
-                    w.y -= 4.0;
+                    [w drawWrapped:blk[@"text"] x:MARGIN_L width:contentW fontName:@"PingFangSC-Medium" size:7.4 r:30 g:67 b:99 lineSpacing:1.7];
+                    w.y -= 2.0;
                 } else if ([type isEqualToString:@"subhead"]) {
-                    [w ensureSpace:26.0];
-                    w.y -= 2.0;
-                    [w drawWrapped:blk[@"text"] x:MARGIN_L width:contentW fontName:@"PingFangSC-Semibold" size:9.2 r:17 g:24 b:39 lineSpacing:2.0];
+                    [w ensureSpace:22.0];
+                    w.y -= 1.0;
+                    [w drawWrapped:blk[@"text"] x:MARGIN_L width:contentW fontName:@"PingFangSC-Semibold" size:8.5 r:17 g:24 b:39 lineSpacing:1.4];
                     if ([blk[@"meta"] length]) {
-                        [w drawWrapped:blk[@"meta"] x:MARGIN_L width:contentW fontName:@"PingFangSC-Medium" size:8.0 r:43 g:91 b:132 lineSpacing:2.0];
+                        [w drawWrapped:blk[@"meta"] x:MARGIN_L width:contentW fontName:@"PingFangSC-Medium" size:7.4 r:43 g:91 b:132 lineSpacing:1.4];
                     }
-                    w.y -= 2.0;
+                    w.y -= 1.0;
                 } else if ([type isEqualToString:@"bullet"]) {
-                    [w drawWrapped:[NSString stringWithFormat:@"•  %@", blk[@"text"]] x:MARGIN_L + 6.0 width:contentW - 6.0 fontName:@"PingFangSC-Regular" size:8.15 r:55 g:65 b:81 lineSpacing:2.4];
-                    w.y -= 1.5;
+                    [w drawWrapped:[NSString stringWithFormat:@"•  %@", blk[@"text"]] x:MARGIN_L + 6.0 width:contentW - 6.0 fontName:@"PingFangSC-Regular" size:7.5 r:55 g:65 b:81 lineSpacing:1.6];
+                    w.y -= 0.8;
                 }
             }
         }
@@ -383,7 +383,6 @@ function buildDocSpec(data, isEn) {
     }
   }
   sections.push({
-    pageBreak: true,
     title: isEn ? 'Work Experience' : '详细工作履历',
     sub: isEn ? 'CAREER TIMELINE' : 'WORK EXPERIENCE',
     blocks: workBlocks,
@@ -404,7 +403,6 @@ function buildDocSpec(data, isEn) {
     projBlocks.push({ type: 'tags', text: `${isEn ? 'Business Value: ' : '业务价值：'}${isEn ? pr.value_en : pr.value}` });
   }
   sections.push({
-    pageBreak: true,
     title: isEn ? 'Featured Projects' : '代表项目案例',
     sub: isEn ? 'CASE STUDIES' : 'FEATURED PROJECTS',
     blocks: projBlocks,

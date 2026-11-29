@@ -93,7 +93,7 @@
   "/img/projects/client-acceptance.jpg": {
     "original": "/img/projects/client-acceptance.jpg",
     "width": 800,
-    "height": 599,
+    "height": 600,
     "fallback": "/img/opt/projects/client-acceptance-800w.jpg",
     "webp_variants": []
   },
@@ -102,6 +102,13 @@
     "width": 800,
     "height": 600,
     "fallback": "/img/opt/projects/client-workshop-800w.jpg",
+    "webp_variants": []
+  },
+  "/img/projects/client-dashboard.jpg": {
+    "original": "/img/projects/client-dashboard.jpg",
+    "width": 800,
+    "height": 880,
+    "fallback": "/img/opt/projects/client-dashboard-800w.jpg",
     "webp_variants": []
   },
   "/img/bg.jpeg": {
