@@ -7,6 +7,7 @@ block content
     var speaking = brandData.speaking || {}
     var events = speaking.events || []
     var topics = speaking.topics || []
+    var gallery = speaking.gallery || {}
 
   section.channel-hero
     div.site-container
@@ -49,6 +50,18 @@ block content
             span.insight-card__cat= ev.location
           h3.insight-card__title= ev.title_zh
           p.insight-card__excerpt= ev.desc_zh
+
+    - var galleryGroups = gallery.groups || (gallery.items && gallery.items.length ? [{ title_zh: gallery.title_zh, items: gallery.items }] : [])
+    each grp in galleryGroups
+      if grp.items && grp.items.length
+        div(style="margin-bottom:48px")
+          span.eyebrow EVENT GALLERY
+          h2(style="margin:6px 0 18px;font-size:1.25rem")= grp.title_zh || gallery.title_zh || '现场图集'
+          div.insights-grid
+            each ph in grp.items
+              div.insight-card
+                != responsive_img(ph.src, { class: 'speaking-card__img', alt: ph.alt || ph.caption, loading: 'lazy', sizes: '(max-width: 768px) 92vw, 560px', style: 'width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 30%;border-radius:6px;margin-bottom:12px;cursor:zoom-in' })
+                p.insight-card__excerpt= ph.caption
 
     div#contact.philosophy-box
       span.eyebrow CONTACT & INQUIRIES

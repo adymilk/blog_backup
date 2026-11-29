@@ -63,6 +63,27 @@ speaking:
     - src: /img/about/speaking-02.jpg
       alt: 演讲现场特写与解决方案表达
       caption: 行业论坛主题演讲与现场互动
+    - src: /img/about/speaking-03.jpg
+      alt: 研讨会演讲现场侧脸特写与话筒表达
+      caption: Minitab 战略合作研讨会 · 解决方案分享现场特写
+    - src: /img/about/speaking-04.jpg
+      alt: 手持话筒讲解 BSA 核心解析与 Profile 廓形对比
+      caption: 2026 Minitab 战略合作研讨会 · BSA 核心解析主题分享
+    - src: /img/about/speaking-05.jpg
+      alt: 赋新能共增长背景板前的演讲合影
+      caption: 2026 Minitab 战略合作研讨会 · 上海现场
+    - src: /img/about/speaking-06.jpg
+      alt: 制造业质量数据平台全景架构主题分享现场
+      caption: 制造业质量数据平台全景架构 · 现场分享
+    - src: /img/about/speaking-07.jpg
+      alt: 质量数据平台五层架构与 Prolink / Minitab / BSA 定位讲解
+      caption: 数据源 → 采集 → SPC → 统计分析 → 智能分析平台
+    - src: /img/about/speaking-08.jpg
+      alt: 2026 Minitab Exchange Conference 苏州现场合影
+      caption: 2026 Minitab Exchange Conference · 苏州
+    - src: /img/about/speaking-09.jpg
+      alt: 2025 Minitab Exchange Conference 上海签名墙寄语
+      caption: 您有数据 · 我们有解决方案 — 2025 Minitab Exchange Conference · 上海
     - src: /img/about/event-01.jpg
       alt: 制造企业现场产品培训与业务交流
       caption: 企业客户现场培训与方案宣讲
@@ -101,6 +122,13 @@ projects:
       role: AI Agent 工作流设计、确定性工具封装与自动化评测闭环架构探索。
       outcome: 形成“确定性统计引擎 + RAG 行业知识 + 评测闭环”的企业级工业 AI 落地架构范式，并持续结合业务场景演进验证。
       link: /projects/industrial-ai-agent-platform/
+    - name: BQL MCP 智能统计分析集成
+      type: AI Agent / MCP 工具集成
+      background: 基于公司对 Minitab 二次开发的接口服务 BQL，将 Minitab 专业统计分析能力开放给 AI Agent 与业务应用。
+      problem: 传统统计软件操作门槛高，已有统计接口缺少面向 Agent 的标准工具契约，能力难以跨应用复用。
+      role: 产品规划、MCP 工具架构设计、自然语言到分析参数的映射机制与 Agent 集成。
+      outcome: 打通自然语言需求到确定性统计结果的调用链路，沉淀可被多 Agent 与业务应用复用的 MCP 工具资产。
+      link: /projects/bql-mcp-analytics/
     - name: 工业软件商业化与产品标准化实践
       type: 产品商业化实践
       background: 围绕传统制造业质量数字化场景，平衡客户定制诉求与标准产品演进，探索可持续的 B2B 商业化路径。

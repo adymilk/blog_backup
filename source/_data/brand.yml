@@ -81,13 +81,13 @@ speaking:
       desc_zh: 围绕制造企业质量数据整合与实时分析痛点，分享自动化统计分析与数字化交付方案。
       desc_en: Shared automated statistical analysis and digital delivery practices for manufacturing quality workflows.
       video: ""
-    - title_zh: 行业论坛与解决方案架构主题分享
-      title_en: Industry Forum · Solution Architecture Keynote
+    - title_zh: 2026 Minitab 战略合作研讨会 · BSA 核心解析与 Profile 廓形对比
+      title_en: 2026 Minitab Strategic Partner Seminar · BSA Core & Profile Analysis
       date: "2026-03-20"
       location: 中国 · 上海
       image: /img/about/speaking-01.jpg
-      desc_zh: 面向企业客户与行业伙伴，探讨工业软件二次开发、数据集成与 AI 创新应用的落地路径。
-      desc_en: Discussed industrial software extensibility, data integration, and practical AI adoption paths.
+      desc_zh: 面向 Minitab 生态伙伴与制造企业质量团队，分享 BSA 平台核心能力、Profile 廓形对比分析与工业统计分析自动化交付实践。
+      desc_en: Shared BSA platform capabilities, profile analysis, and automated industrial statistics delivery at the Minitab strategic partner seminar.
       video: ""
     - title_zh: 制造企业现场产品培训与实时分析方案宣讲
       title_en: Enterprise On-site Training & Live Analytics Demo
@@ -97,3 +97,54 @@ speaking:
       desc_zh: 面向一线制造质量与工程团队开展 MSA / SPC / 过程能力实时分析平台实战培训与交流。
       desc_en: Delivered hands-on enterprise training on real-time MSA, SPC, and process capability analytics.
       video: ""
+    - title_zh: 2026 Minitab Exchange Conference · 苏州
+      title_en: 2026 Minitab Exchange Conference · Suzhou
+      date: "2026-06-12"
+      location: 中国 · 苏州
+      image: /img/about/speaking-08.jpg
+      desc_zh: 参与 Minitab 年度用户交流会，围绕质量数据分析与工业统计应用实践开展交流。
+      desc_en: Joined the annual Minitab Exchange Conference to discuss quality analytics and industrial statistics practices.
+      video: ""
+    - title_zh: 2025 Minitab Exchange Conference · 上海
+      title_en: 2025 Minitab Exchange Conference · Shanghai
+      date: "2025-05-23"
+      location: 中国 · 上海
+      image: /img/about/speaking-09.jpg
+      desc_zh: 参与年度用户交流会，围绕「您有数据，我们有解决方案」主题进行现场交流与寄语签名。
+      desc_en: Participated in the annual user conference themed "You have data. We have solutions." and left a signature message.
+      video: ""
+  gallery:
+    groups:
+      - title_zh: 2026 Minitab 战略合作研讨会 · 现场图集
+        title_en: 2026 Minitab Strategic Partner Seminar · Event Gallery
+        items:
+          - src: /img/about/speaking-01.jpg
+            alt: 研讨会演讲现场全景与 BSA 核心解析主题屏幕
+            caption: 演讲现场全景 · BSA 核心解析及 Profile 廓形对比
+          - src: /img/about/speaking-02.jpg
+            alt: 演讲现场手持话筒讲解
+            caption: 现场分享 · 工业统计分析自动化交付实践
+          - src: /img/about/speaking-03.jpg
+            alt: 演讲现场侧脸特写
+            caption: 解决方案架构与产品能力阐述
+          - src: /img/about/speaking-04.jpg
+            alt: 手持话筒讲解 BSA 核心解析
+            caption: 2026 Minitab 战略合作研讨会 · 上海
+          - src: /img/about/speaking-05.jpg
+            alt: 赋新能共增长背景板前合影
+            caption: 赋新能 · 共增长 · Minitab 战略合作研讨会
+          - src: /img/about/speaking-06.jpg
+            alt: 制造业质量数据平台全景架构主题分享现场
+            caption: 主题分享 · 制造业质量数据平台全景架构
+          - src: /img/about/speaking-07.jpg
+            alt: 质量数据平台五层架构与 Prolink / Minitab / BSA 定位讲解
+            caption: 数据接入 → 采集 → SPC → 统计分析 → 智能分析平台
+      - title_zh: Minitab Exchange Conference · 现场记录
+        title_en: Minitab Exchange Conference · Event Moments
+        items:
+          - src: /img/about/speaking-08.jpg
+            alt: 2026 Minitab Exchange Conference 苏州现场合影
+            caption: 2026 Minitab Exchange Conference · 苏州
+          - src: /img/about/speaking-09.jpg
+            alt: 2025 Minitab Exchange Conference 上海签名墙寄语
+            caption: 您有数据 · 我们有解决方案 — 2025 Minitab Exchange Conference · 上海

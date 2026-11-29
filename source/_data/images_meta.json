@@ -41,6 +41,69 @@
     "fallback": "/img/opt/about/event-02-800w.jpg",
     "webp_variants": []
   },
+  "/img/about/speaking-03.jpg": {
+    "original": "/img/about/speaking-03.jpg",
+    "width": 800,
+    "height": 533,
+    "fallback": "/img/opt/about/speaking-03-800w.jpg",
+    "webp_variants": []
+  },
+  "/img/about/speaking-04.jpg": {
+    "original": "/img/about/speaking-04.jpg",
+    "width": 800,
+    "height": 533,
+    "fallback": "/img/opt/about/speaking-04-800w.jpg",
+    "webp_variants": []
+  },
+  "/img/about/speaking-05.jpg": {
+    "original": "/img/about/speaking-05.jpg",
+    "width": 800,
+    "height": 533,
+    "fallback": "/img/opt/about/speaking-05-800w.jpg",
+    "webp_variants": []
+  },
+  "/img/about/speaking-06.jpg": {
+    "original": "/img/about/speaking-06.jpg",
+    "width": 800,
+    "height": 533,
+    "fallback": "/img/opt/about/speaking-06-800w.jpg",
+    "webp_variants": []
+  },
+  "/img/about/speaking-07.jpg": {
+    "original": "/img/about/speaking-07.jpg",
+    "width": 800,
+    "height": 533,
+    "fallback": "/img/opt/about/speaking-07-800w.jpg",
+    "webp_variants": []
+  },
+  "/img/about/speaking-08.jpg": {
+    "original": "/img/about/speaking-08.jpg",
+    "width": 800,
+    "height": 531,
+    "fallback": "/img/opt/about/speaking-08-800w.jpg",
+    "webp_variants": []
+  },
+  "/img/about/speaking-09.jpg": {
+    "original": "/img/about/speaking-09.jpg",
+    "width": 800,
+    "height": 533,
+    "fallback": "/img/opt/about/speaking-09-800w.jpg",
+    "webp_variants": []
+  },
+  "/img/projects/client-acceptance.jpg": {
+    "original": "/img/projects/client-acceptance.jpg",
+    "width": 800,
+    "height": 599,
+    "fallback": "/img/opt/projects/client-acceptance-800w.jpg",
+    "webp_variants": []
+  },
+  "/img/projects/client-workshop.jpg": {
+    "original": "/img/projects/client-workshop.jpg",
+    "width": 800,
+    "height": 600,
+    "fallback": "/img/opt/projects/client-workshop-800w.jpg",
+    "webp_variants": []
+  },
   "/img/bg.jpeg": {
     "original": "/img/bg.jpeg",
     "width": 800,

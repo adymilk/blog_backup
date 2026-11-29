@@ -51,7 +51,8 @@ description: 结合自然语言交互、RAG 企业知识库、MCP 确定性工�
 ## 6. 阶段进展与定位
 
 - 该方向目前处于产品架构演进与企业应用场景持续验证阶段，重点聚焦工业质量数据底座与 AI 工作流的协同融合，探索可复制、可验证的产业 AI 落地范式。
-- **延伸阅读**：[企业级工业 AI 应用架构实践：RAG、MCP 与评测闭环如何协同](/2026/11/22/2026-11-22-enterprise-industrial-ai-architecture/)
+- 与 [BQL MCP 智能统计分析集成](/projects/bql-mcp-analytics/) 的分工：本页侧重 RAG 知识检索、评测闭环与整体架构方法论；BQL MCP 案例侧重把 Minitab 统计能力封装为 Agent 可调用工具的具体集成交付。
+- **延伸阅读**：[企业级工业 AI 应用架构实践：RAG、MCP 与评测闭环如何协同](/2026/11/22/2026-11-22-enterprise-industrial-ai-architecture/) · [关联案例：BQL MCP 智能统计分析集成](/projects/bql-mcp-analytics/)
 
 ## 7. 经验总结
 

@@ -202,9 +202,11 @@ work_experience:
           - 围绕企业级 AI 应用规划、AI Agent 与智能工作流、AI 数据治理与智能分析方向开展持续探索。
           - 探索工业软件与 AI 技术融合，包括智能统计分析、自动化报告生成、企业知识库及智能业务应用。
           - 重点参与规划 BSA Data Hub 企业数据集成与智能数据处理平台，探索多源数据接入、数据标准化、ETL 自动化、统一测量事件模型及多分析引擎协同。
+          - 基于公司对 Minitab 二次开发的接口服务 BQL，设计并实现 MCP 接入能力，将 Minitab 统计分析算法封装为 AI Agent 可调用的标准化工具，打通自然语言需求识别、参数传递与结果返回的调用链路。
         items_en:
           - Explored enterprise AI planning, AI Agents, automated workflows, AI-assisted data governance, automated reporting, and enterprise knowledge bases.
           - Participated in planning BSA Data Hub for multi-source industrial data ingestion, ETL automation, unified measurement event modeling, and multi-engine analytics.
+          - Built on BQL, the company's Minitab secondary-development interface service, designed and implemented MCP integration that packages Minitab algorithms as standardized AI-agent-callable tools and enables the natural-language-to-result loop.
 
   - company: 安徽居者之家网络科技有限公司
     company_en: Anhui Juzhezhijia Network Technology Co., Ltd.
@@ -302,6 +304,30 @@ featured_projects:
     value_en: "Aims to reduce industrial data silos and establish a unified foundation for quality analytics and AI applications. (Note: selected AI and multi-engine capabilities remain in planning and exploratory stages.)"
     link: /projects/enterprise-etl-integration/
 
+  - code: "04"
+    name: BQL MCP — 面向 AI Agent 的 Minitab 智能统计分析集成
+    name_en: BQL MCP - Minitab Analytics Integration for AI Agents
+    short_name: BQL MCP
+    stage: 能力建设与场景验证
+    stage_en: Capability Building & Validation
+    role: 产品规划 / 技术架构设计 / AI 应用集成
+    role_en: Product Planning / Systems Architecture / AI Application Integration
+    positioning: 基于公司对 Minitab 二次开发的接口服务 BQL，将 Minitab 专业统计算法封装为 AI Agent 可调用的标准化 MCP 工具，使用户通过自然语言描述需求即可完成专业统计分析。
+    positioning_en: Built on BQL, the company's secondary-development interface service for Minitab, wrapping Minitab statistical algorithms as standardized MCP tools for natural-language analysis.
+    responsibilities:
+      - 基于 MCP 协议设计工具封装方案与调用规范，统一工具描述、参数传递和结果返回格式。
+      - 设计自然语言分析需求识别与参数映射机制，驱动 Agent 自动选择并调用对应统计工具。
+      - 复用 BQL 现有 Minitab 算法能力，使专业分析能力以标准工具形式被多个 Agent 和业务系统集成。
+      - 定义 AI Agent 与统计引擎的确定性边界，所有数值计算由统计引擎执行，模型仅负责意图理解与结果解读。
+    responsibilities_en:
+      - Designed MCP-based tool packaging and invocation contracts, unifying tool descriptions, parameter passing, and result formats.
+      - Built intent recognition and parameter mapping from natural language to structured statistical tool calls.
+      - Reused existing BQL/Minitab algorithms so professional analytics can be integrated by multiple agents and business applications.
+      - Defined a deterministic boundary where all numeric computation stays in the statistical engine and the model handles intent and interpretation.
+    value: 建立 BQL 统计能力面向 AI Agent 的标准化接入范式，沉淀可复用 MCP 工具资产，探索传统工业统计软件向自然语言交互演进。
+    value_en: Established a standardized agent-facing integration pattern for BQL analytics and reusable MCP tool assets for natural-language industrial statistics.
+    link: /projects/bql-mcp-analytics/
+
 core_competencies:
   - num: "01"
     en: ARCHITECTURE
@@ -385,6 +411,7 @@ technical_expertise:
     domain_en: AI & Intelligent Applications
     items:
       - AI Agent
+      - MCP 协议与工具设计
       - RAG 与企业知识库
       - AI Workflow
       - 企业数据治理
@@ -392,6 +419,7 @@ technical_expertise:
       - 自动化报告生成
     items_en:
       - AI Agent
+      - MCP Protocol & Tool Design
       - RAG & Enterprise Knowledge Base
       - AI Workflow
       - Enterprise Data Governance
@@ -446,6 +474,27 @@ speaking:
     - src: /img/about/speaking-02.jpg
       alt: 演讲现场技术与产品阐述
       caption: 产品规划与技术架构专题阐述
+    - src: /img/about/speaking-03.jpg
+      alt: Minitab 战略合作研讨会演讲现场特写
+      caption: 解决方案架构现场分享
+    - src: /img/about/speaking-04.jpg
+      alt: BSA 核心解析与 Profile 廓形对比主题分享
+      caption: 2026 Minitab 战略合作研讨会 · 上海
+    - src: /img/about/speaking-05.jpg
+      alt: 赋新能共增长研讨会背景板前合影
+      caption: 2026 Minitab 战略合作研讨会 · 现场合影
+    - src: /img/about/speaking-06.jpg
+      alt: 制造业质量数据平台全景架构主题分享
+      caption: 制造业质量数据平台全景架构 · 现场分享
+    - src: /img/about/speaking-07.jpg
+      alt: 质量数据平台五层架构讲解现场
+      caption: 数据源 → 采集 → SPC → 统计分析 → 智能分析平台
+    - src: /img/about/speaking-08.jpg
+      alt: 2026 Minitab Exchange Conference 苏州现场
+      caption: 2026 Minitab Exchange Conference · 苏州
+    - src: /img/about/speaking-09.jpg
+      alt: 2025 Minitab Exchange Conference 上海签名墙
+      caption: 2025 Minitab Exchange Conference · 上海
     - src: /img/about/event-01.jpg
       alt: 企业客户现场培训与方案交流
       caption: 面向制造企业团队的产品培训与方案汇报

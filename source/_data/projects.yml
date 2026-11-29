@@ -12,7 +12,7 @@ projects:
     status: 商业化落地产品
     summary_zh: 解决桌面级工业统计软件无法被 Web 系统直接并发调用的架构约束，结合 BSA-MSA 平台实现自动化统计分析、测量系统评估与标准报告交付。
     summary_en: Bridging desktop statistical engines with modern web applications through resilient async task orchestration and standardized MSA workflows.
-    cover: /img/speaking-minitab.jpg
+    cover: /img/projects/client-workshop.jpg
     tags:
       - 工业软件集成
       - Minitab / MSA
@@ -28,7 +28,7 @@ projects:
     status: 商业化落地产品
     summary_zh: 面向智能制造质量工程场景，打通产线数据采集、判异规则计算、实时控制图可视化与过程能力分析链路，推动质量管理在线化与实时化。
     summary_en: Real-time statistical process control and anomaly detection pipeline for smart manufacturing quality engineering.
-    cover: /img/about/event-02.jpg
+    cover: /img/projects/client-acceptance.jpg
     tags:
       - SPC / 过程能力分析
       - Minitab 与 Python 融合
@@ -52,6 +52,22 @@ projects:
       - 评测体系
     url: /projects/industrial-ai-agent-platform/
 
+  - slug: bql-mcp-analytics
+    featured: false
+    title_zh: BQL MCP — 面向 AI Agent 的 Minitab 智能统计分析集成
+    title_en: BQL MCP - Minitab Analytics Integration for AI Agents
+    category: AI Agent 产品探索
+    status: 能力建设与场景验证
+    summary_zh: 基于公司对 Minitab 二次开发接口服务 BQL，将 Minitab 专业统计算法封装为 AI Agent 可调用的标准化 MCP 工具，打通自然语言需求到确定性分析结果的调用链路。
+    summary_en: Built on BQL, the company's secondary-development interface service for Minitab, wrapping Minitab algorithms as standardized MCP tools for AI agents.
+    cover: /img/posts/industrial-ai-mcp-boundary.svg
+    tags:
+      - MCP 工具化
+      - AI Agent 集成
+      - Minitab 统计分析
+      - 自然语言分析
+    url: /projects/bql-mcp-analytics/
+
   - slug: enterprise-etl-integration
     featured: false
     title_zh: BSA Data Hub 企业多源异构数据集成与 ETL 架构
@@ -60,7 +76,7 @@ projects:
     status: 架构规划与探索实践
     summary_zh: 针对制造现场 MES、ERP、SQL Server、MySQL 等多系统数据孤岛问题，规划标准化连接器、ETL 清洗校验与统一测量事件模型底座。
     summary_en: Standardized ETL, unified measurement event modeling, and data governance architecture connecting fragmented manufacturing systems.
-    cover: /img/bg.jpeg
+    cover: /img/about/speaking-07.jpg
     tags:
       - 数据工程
       - ETL

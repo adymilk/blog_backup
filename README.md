@@ -68,7 +68,7 @@ published: true          # 设为 false 可下架隐藏文章
 
 ### 4. 管理首页个人品牌、哲学与演讲信息
 - 编辑 `source/_data/brand.yml` 即可直接更新首页首屏文案、三大核心领域、个人理念、演讲活动记录及联系邮箱。
-- 编辑 `source/_data/profile.yml` 可同步更新 `/resume/` 与 `/about/` 页面的联系方式和能力矩阵。
+- 编辑 `source/_data/resume.yml` 可同步更新 `/resume/` 页面与中英文 PDF 简历；编辑 `source/_data/about.yml` 可更新 `/about/` 页面的文案、照片与项目展示。
 
 ---
 
