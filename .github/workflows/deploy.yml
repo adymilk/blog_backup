@@ -51,6 +51,9 @@ jobs:
           ssh-keyscan -t rsa github.com >> ~/.ssh/known_hosts 2>/dev/null
           git config --global user.name  "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          # _config.yml 里的 repo 用的是本机 ~/.ssh/config 中的别名，CI runner 上没有，
+          # 这里把别名重写为真实地址，否则会报 Could not resolve hostname。
+          git config --global url."git@github.com:".insteadOf "git@github-pages-adymilk:"
 
       # 推送到 adymilk/adymilk.github.io
       # ⚠️ 必须用 Deploy Key 而不是 GITHUB_TOKEN ——
