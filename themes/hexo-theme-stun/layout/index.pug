@@ -31,7 +31,21 @@ block content
         p.hero__desc(data-zh=hero.intro_zh data-en=hero.intro_en)= hero.intro_zh
         div.hero__actions
           a.btn.btn--primary(href=url_for('/projects/') data-zh="探索我的项目 →" data-en="Explore Projects →") 探索我的项目 →
-          a.btn.btn--secondary(href=url_for('/insights/') data-zh="阅读我的观点" data-en="Read Insights") 阅读我的观点
+          a.btn.btn--secondary(href=url_for('/resume/') data-zh="查看职业简历" data-en="Executive Resume") 查看职业简历
+          a.btn.btn--secondary(href=url_for('/insights/') data-zh="阅读深度文章" data-en="Read Insights") 阅读深度文章
+        div.hero__proof
+          div.hero__proof-item
+            strong.mono(data-zh="5人" data-en="5") 5人
+            span(data-zh="研发团队管理" data-en="R&D Team Led") 研发团队管理
+          div.hero__proof-item
+            strong.mono(data-zh="约40家" data-en="~40") 约40家
+            span(data-zh="制造企业客户" data-en="Industrial Clients") 制造企业客户
+          div.hero__proof-item
+            strong.mono(data-zh="约50个" data-en="~50") 约50个
+            span(data-zh="累计参与项目" data-en="Projects Delivered") 累计参与项目
+          div.hero__proof-item
+            strong.mono Minitab
+            span(data-zh="生态研讨会演讲嘉宾" data-en="Ecosystem Speaker") 生态研讨会演讲嘉宾
       div.hero__visual
         != responsive_img(hero.portrait || '/img/avatar-pro.jpg', { class: 'hero__photo', alt: hero.portrait_alt || '王恒演讲现场', loading: 'eager', fetchpriority: 'high', sizes: '(max-width: 768px) 92vw, 460px' })
         div.hero__caption
@@ -48,7 +62,7 @@ block content
         ul.profile-strip__points
           li 长期深耕工业软件、智能制造与质量数据分析（SPC / MSA / Minitab）。
           li 具备企业级软件产品规划、技术架构设计与产品商业化落地完整经验。
-          li 熟悉 AI Agent、RAG 企业知识库、数据工程（ETL）与系统集成。
+          li 熟悉 AI Agent、MCP 工具集成、RAG 企业知识库与多源数据工程（ETL）。
           li 擅长跨部门协作、产品宣讲、客户培训及公开场合行业分享。
 
   section.section.section--bordered(data-reveal)
@@ -121,11 +135,11 @@ block content
         div
           span.eyebrow 06 / SPEAKING & COLLABORATION
           h2.section__title(data-zh="公开演讲与商业合作" data-en="Speaking & Collaboration") 公开演讲与商业合作
-        a.section__more(href=url_for('/speaking/') data-zh="演讲与合作详情 →" data-en="Speaking Details →") 演讲与合作详情 →
+        a.section__more(href=url_for('/speaking/') data-zh="查看 2025–2026 演讲与会议图集 →" data-en="Speaking Gallery →") 查看 2025–2026 演讲与会议图集 →
       div.speaking-split
-        != responsive_img('/img/speaking-minitab.jpg', { class: 'speaking-split__img speaking-card__img', alt: '2025 上海 Minitab 战略合作研讨会演讲现场', loading: 'lazy', sizes: '(max-width: 768px) 92vw, 480px' })
+        != responsive_img('/img/about/speaking-01.jpg', { class: 'speaking-split__img speaking-card__img', alt: '2026 上海 Minitab 战略合作研讨会演讲现场', loading: 'lazy', sizes: '(max-width: 768px) 92vw, 480px' })
         div
-          span.eyebrow 2025.02 · SHANGHAI
+          span.eyebrow 2026.03 · SHANGHAI · MINITAB PARTNER SEMINAR
           h3.section__title(style="margin-top:8px" data-zh="行业分享、企业内训与数字化咨询" data-en="Keynotes, Enterprise Training & Advisory") 行业分享、企业内训与数字化咨询
           p(style="color:var(--text-secondary);margin-top:10px" data-zh=speaking.summary_zh data-en=speaking.summary_en)= speaking.summary_zh
           ul.speaking-split__topics

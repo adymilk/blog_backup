@@ -36,27 +36,11 @@ projects:
       - 智能制造
     url: /projects/realtime-spc-control-chart/
 
-  - slug: industrial-ai-agent-platform
-    featured: true
-    title_zh: 工业数据分析 AI Agent 与企业知识工作流探索
-    title_en: Industrial Analytics AI Agent & Knowledge Workflow
-    category: AI Agent 产品探索
-    status: 持续演进中
-    summary_zh: 结合自然语言交互、RAG 企业知识库、MCP 确定性工具调用与回归评测闭环，探索 AI 在工业质量分析与自动报告中的企业级落地。
-    summary_en: Exploring natural-language SPC analysis, RAG knowledge bases, MCP tools, and evaluation loops for industrial teams.
-    cover: /img/avatar-pro.jpg
-    tags:
-      - AI Agent
-      - RAG & 知识库
-      - MCP / AI Workflow
-      - 评测体系
-    url: /projects/industrial-ai-agent-platform/
-
   - slug: bql-mcp-analytics
-    featured: false
+    featured: true
     title_zh: BQL MCP — 面向 AI Agent 的 Minitab 智能统计分析集成
     title_en: BQL MCP - Minitab Analytics Integration for AI Agents
-    category: AI Agent 产品探索
+    category: AI Agent / MCP 集成
     status: 能力建设与场景验证
     summary_zh: 基于公司对 Minitab 二次开发接口服务 BQL，将 Minitab 专业统计算法封装为 AI Agent 可调用的标准化 MCP 工具，打通自然语言需求到确定性分析结果的调用链路。
     summary_en: Built on BQL, the company's secondary-development interface service for Minitab, wrapping Minitab algorithms as standardized MCP tools for AI agents.
@@ -67,6 +51,22 @@ projects:
       - Minitab 统计分析
       - 自然语言分析
     url: /projects/bql-mcp-analytics/
+
+  - slug: industrial-ai-agent-platform
+    featured: false
+    title_zh: 工业数据分析 AI Agent 与企业知识工作流探索
+    title_en: Industrial Analytics AI Agent & Knowledge Workflow
+    category: AI Agent 产品探索
+    status: 持续演进中
+    summary_zh: 结合自然语言交互、RAG 企业知识库、MCP 确定性工具调用与回归评测闭环，探索 AI 在工业质量分析与自动报告中的企业级落地。
+    summary_en: Exploring natural-language SPC analysis, RAG knowledge bases, MCP tools, and evaluation loops for industrial teams.
+    cover: /img/posts/rag-mcp-eval-pipeline.svg
+    tags:
+      - AI Agent
+      - RAG & 知识库
+      - MCP / AI Workflow
+      - 评测体系
+    url: /projects/industrial-ai-agent-platform/
 
   - slug: enterprise-etl-integration
     featured: false

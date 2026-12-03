@@ -468,39 +468,18 @@ speaking:
     - Product Training & Knowledge Sharing
   photos:
     - src: /img/about/speaking-01.jpg
-      alt: 行业会议公开演讲现场全景
-      caption: 行业论坛主题演讲与工业数字化趋势分享
+      alt: 2026 Minitab 战略合作研讨会主题演讲现场全景
+      caption: 2026 Minitab 战略合作研讨会 · BSA 核心解析主题演讲
       featured: true
-    - src: /img/about/speaking-02.jpg
-      alt: 演讲现场技术与产品阐述
-      caption: 产品规划与技术架构专题阐述
-    - src: /img/about/speaking-03.jpg
-      alt: Minitab 战略合作研讨会演讲现场特写
-      caption: 解决方案架构现场分享
-    - src: /img/about/speaking-04.jpg
-      alt: BSA 核心解析与 Profile 廓形对比主题分享
-      caption: 2026 Minitab 战略合作研讨会 · 上海
-    - src: /img/about/speaking-05.jpg
-      alt: 赋新能共增长研讨会背景板前合影
-      caption: 2026 Minitab 战略合作研讨会 · 现场合影
     - src: /img/about/speaking-06.jpg
       alt: 制造业质量数据平台全景架构主题分享
-      caption: 制造业质量数据平台全景架构 · 现场分享
+      caption: 制造业质量数据平台全景架构专题分享
     - src: /img/about/speaking-07.jpg
       alt: 质量数据平台五层架构讲解现场
-      caption: 数据源 → 采集 → SPC → 统计分析 → 智能分析平台
-    - src: /img/about/speaking-08.jpg
-      alt: 2026 Minitab Exchange Conference 苏州现场
-      caption: 2026 Minitab Exchange Conference · 苏州
-    - src: /img/about/speaking-09.jpg
-      alt: 2025 Minitab Exchange Conference 上海签名墙
-      caption: 2025 Minitab Exchange Conference · 上海
+      caption: 数据接入 → SPC → 统计分析 → 智能平台架构阐述
     - src: /img/about/event-01.jpg
       alt: 企业客户现场培训与方案交流
-      caption: 面向制造企业团队的产品培训与方案汇报
-    - src: /img/about/event-02.jpg
-      alt: Brumano Smart Analytics 平台现场演示
-      caption: 工业质量数据分析（SPC / MSA）产品现场演示
+      caption: 制造企业现场产品培训与解决方案汇报
 
 languages_and_international:
   title_zh: 语言能力与国际化协作经验

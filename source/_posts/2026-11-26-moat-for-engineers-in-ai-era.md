@@ -11,7 +11,7 @@ tags:
 cover: /img/posts/engineer-moat-ai-era.svg
 description: 当大模型让编写常规代码与搭建 CRUD 系统的边际成本趋近于零，纯技术栈壁垒正在快速消融。深耕垂直产业的工程师，真正的不可替代性来自哪里？
 keywords: AI 时代个人竞争力, 职业发展, 工业软件, 产业数字化
-featured: true
+featured: false
 toc: true
 published: true
 ---
